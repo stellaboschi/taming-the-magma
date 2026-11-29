@@ -30,6 +30,7 @@ Qui cerchiamo di resistere al caos, un ragionamento per volta.
 
 ## Latest Posts
 
+* [La corrente del cielo, 随天之流 (11-10-2026)](2026-10-11-sky-flow.md)
 * [Sprinter’s Training for Writers, or: Falling in Love with Surge AI (16-09-2026)](2026-09-16-surge-ai.md)
 * [Tokyo - Summer of '26. Un viaggio immaginario (19/24-08-2026)](2026-08-25-tokyo.md)
 * [Da Bogliasco (Genova) all’alterità cognitiva dell'AI (21-06-2026)](2026-06-21-bogliasco.md)
