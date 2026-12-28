@@ -23,6 +23,6 @@ See you around.*
 
 [← Return to Fili Sottili - IT](index.md)  
 
-[← Return to Stella Boschi's Main Hub](https://stellaboschi.github.io/)
+[← Return to Stella Boschi's Main Hub](https://stellaboschi.io/)
 
 {% include footer.html %}
