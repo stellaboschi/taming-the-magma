@@ -181,6 +181,6 @@ Per oggi mi accingo a concludere con una riflessione sulla fatica di scrivere. A
 
 [← Return to Fili Sottili - IT](index.md)  
 
-[← Return to Stella Boschi's Main Hub](https://stellaboschi.github.io/)
+[← Return to Stella Boschi's Main Hub](https://stellaboschi.io/)
 
 {% include footer.html %}
