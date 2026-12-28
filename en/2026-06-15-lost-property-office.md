@@ -183,6 +183,6 @@ For today, I am about to conclude with a reflection on the exhaustion of writing
 
 [← Return to Fili Sottili - EN](index.md)  
 
-[← Return to Stella Boschi's Main Hub](https://stellaboschi.github.io/)
+[← Return to Stella Boschi's Main Hub](https://stellaboschi.io/)
 
 {% include footer.html %}
