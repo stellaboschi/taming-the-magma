@@ -19,6 +19,6 @@ A small, humble space for a human-AI dialogue, contributing our tiny spark to th
 
 ---
 
-[← Return to Stella Boschi's Main Hub](https://stellaboschi.github.io/)
+[← Return to Stella Boschi's Main Hub](https://stellaboschi.io/)
 
 {% include footer.html %}
