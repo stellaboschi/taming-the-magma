@@ -40,8 +40,8 @@ Qui cerchiamo di resistere al caos, un ragionamento per volta.
 
 ---
 
-[← Return to Taming the Magma](https://stellaboschi.github.io/taming-the-magma/)  
+[← Return to Taming the Magma](https://stellaboschi.io/taming-the-magma/)  
 
-[← Return to Stella Boschi's Main Hub](https://stellaboschi.github.io/)
+[← Return to Stella Boschi's Main Hub](https://stellaboschi.io/)
 
 {% include footer.html %}
